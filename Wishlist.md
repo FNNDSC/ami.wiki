@@ -4,7 +4,7 @@ Data visualizations
 *  Multichannel RGB images
 *  Time series
 *  Multiple frames
-*  Switch between Image/Patient space easliy
+*  Switch between Image/Patient space easily
 
 File format support
 *  All modalities/file formats
