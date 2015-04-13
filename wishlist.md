@@ -13,6 +13,7 @@ File format support
 
 Events handling
 *  Bind interactors/events easily
+*  Switch to turn on/off events. It is needed if we want to drag a renderer around, without affecting what is being renderer.
 
 Widget
 * Shared Pointer: the idea it to have a unique object using sprites. Users can point something or "track mouse". It will update the pointer position. The position of the pointer is then updated for all the collaborators
