@@ -17,3 +17,7 @@ Events handling
 
 Widget
 * Shared Pointer: the idea it to have a unique object using sprites. Users can point something or "track mouse". It will update the pointer position. The position of the pointer is then updated for all the collaborators
+
+Volume object
+* return raw data array to create thumbnail
+* should be dicom like (x frames)
