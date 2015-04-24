@@ -15,6 +15,7 @@
 
 ### Visualize DCM
 * visualize "stack". Stack.view? Stack.core? or all in image? (better in stack for modularity)
+* spacing is frame-specific whereas geometry is stack-specific
 
 ### Basic interaction
 * 2d interactor
