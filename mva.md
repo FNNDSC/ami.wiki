@@ -1,22 +1,22 @@
-= Build basic functionalities for Image visualization =
+## Build basic functionalities for Image visualization
 (being used in mi2b2 viewer for instance)
 
-== Load DCM ==
+###  Load DCM
 * external
 * from url
 * from HTML5 file object
 * from array buffer
 * use promise -> blob -> array buffer
 
-== Parse DCM ==
+### Parse DCM
 * image structure
 * filled with dicomParser, then dcmjs
 * follow dicom multi frame new standards/logic
 
-== Visualize DCM ==
+### Visualize DCM
 * visualize "stack". Stack.view? Stack.core? or all in image? (better in stack for modularity)
 
-== Basic interaction ==
+### Basic interaction
 * 2d interactor
 * camera
 * go over frames in a stack
@@ -24,7 +24,7 @@
 * thresholding
 * invert colors
 
-== Dev environment ==
+### Dev environment
 * Gulp
 * Example
 * Doc
@@ -32,7 +32,7 @@
 * Compilation
 * Deployment
 
-= Next =
+## Next
 * Get pixel intensity at cursor position
 * Navigator widget?
 * Image Space to LPS in 1 click!
@@ -40,3 +40,6 @@
 * Reslicing
 * N stacks?
 * Temporal resolution
+* More file formats
+* Models
+* Tracts
