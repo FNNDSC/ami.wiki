@@ -1,0 +1,5 @@
+Build basic functionalities for Image visualization (being used in mi2b2 viewer for instance)
+* Load DCM (external? use promise -> blob -> array buffer)
+* Parse DCM (image structure filled with dicomParser)
+* Visualize DCM (visualize "stack")
+* Basic interaction (go over frames in a stack, window-level, thresholding)
