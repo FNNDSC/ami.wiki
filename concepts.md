@@ -5,19 +5,22 @@ Those elements focus on medical imaging data visualization.
 We follow DICOM's (image > stack > frame) approach to keep the code organized, flexible and powerful.
 
 ## Frame
-### == Related Geometries ==
+### Related Geometries
 #### Plane geometry
 http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry
 
-### == Texture ==
+### Texture
 
-### == Helper ==
+### Helper
 
 ## Stack
-### == Related Geometries ==
+### Related Geometries
 #### Slice geometry
 Extract a slice from a stack given a cut-plane.
 
-### == Texture ==
+### Texture
 
-### == Helper ==
+### Helper
+* Raw data
+* Frame Helpers
+* Return: object ready to be viewed
