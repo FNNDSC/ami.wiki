@@ -6,15 +6,17 @@ We follow DICOM's (image > stack > frame) approach to keep the code organized, f
 
 ## Frame
 ### == Related Geometries ==
-#### http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry
+#### Plane geometry
+http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry
 
 ### == Texture ==
 
 ### == Helper ==
 
 ## Stack
-### == Geometry ==
-A frame geometry is just a plane. It is already provided by http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry
+### == Related Geometries ==
+#### Slice geometry
+Extract a slice from a stack given a cut-plane.
 
 ### == Texture ==
 
