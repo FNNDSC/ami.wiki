@@ -10,8 +10,8 @@ Tag/version mechanism
 
 
 # Alpha
-## :warning: Parsers:
-### :warning: DCM
+## Parsers:
+### DCM
 :warning:  DCM (grayscale, rgb, uint8, int8, uint16, compressed)
 
 ## :warning: Helpers:
