@@ -1,4 +1,12 @@
-## Beta
+### Guidelines
+
+:white_check_mark: done
+
+:warning: in progress
+
+:x: not started
+
+## :x: Beta
 ### Models
 #### Mesh?
 #### Trk?
@@ -13,7 +21,7 @@ Build system
 Tag/version mechanism
 
 
-## Alpha
+## :warning: Alpha
 ### Models
 #### Frame
 * :warning: structure
@@ -59,11 +67,3 @@ Tag/version mechanism
 ### Examples
 #### Linked  views
 #### Dicom upload
-
-# Guidelines:
-
-:white_check_mark: done
-
-:warning: in progress
-
-:x: not started
