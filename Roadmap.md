@@ -1,30 +1,41 @@
-# Beta
-## Parser
-### Nii
-### VTK
-### TRK
+## Beta
+### Parser
+#### Nii
+#### VTK
+#### TRK
 
 Build system
 
 Tag/version mechanism
 
 
-# Alpha
-## Parsers:
-### DCM
-:warning:  DCM (grayscale, rgb, uint8, int8, uint16, compressed)
+## Alpha
+### Parsers:
+#### DCM
+* :warning: grayscale
+* :warning: rgb
+* :warning: compressed (j2k)
+* :warning: int8, unit8, int16, unit16
 
-## :warning: Helpers:
+### Loaders:
+#### DCM
 
-## :warning: Loaders:
+### Shaders:
+#### Stack
+
+### Helpers:
+#### Stack
+
+### Widgets:
+
+### Examples:
+#### Linked  views
+####
+
+# Guidelines:
 
 :white_check_mark: done
 
 :warning: in progress
 
 :x: not started
-
-
-Widgets:
-
-Examples:
