@@ -1,7 +1,8 @@
 # Beta
-Parsers: Nii
-VTK
-TRK
+## Parser
+### Nii
+### VTK
+### TRK
 
 Build system
 
@@ -9,15 +10,13 @@ Tag/version mechanism
 
 
 # Alpha
-Parsers:
-
+## :warning: Parsers:
+### :warning: DCM
 :warning:  DCM (grayscale, rgb, uint8, int8, uint16, compressed)
 
-Helpers:
+## :warning: Helpers:
 
-
-
-Loaders:
+## :warning: Loaders:
 
 :white_check_mark: done
 
