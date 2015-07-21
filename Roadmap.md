@@ -1,4 +1,8 @@
 ## Beta
+### Models
+#### Mesh?
+#### Trk?
+
 ### Parser
 #### Nii
 #### VTK
@@ -10,7 +14,11 @@ Tag/version mechanism
 
 
 ## Alpha
-### Parsers:
+### Models
+#### Frame
+#### Stack
+#### Series
+### Parsers
 #### DCM
 * :warning: grayscale
 * :warning: rgb
