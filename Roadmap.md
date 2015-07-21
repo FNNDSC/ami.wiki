@@ -10,11 +10,14 @@ ____
 ## :x: Beta
 ### Models
 #### Mesh?
+
 #### Trk?
 
 ### Parser
 #### Nii
+
 #### VTK
+
 #### TRK
 
 ### Shaders
@@ -30,15 +33,19 @@ ___
 
 ## :warning: Alpha
 ### Models
+
 #### Frame
 * :warning: structure
 * :warning: methods
+
 #### Stack
 * :warning: structure
 * :warning: methods
+
 #### Series
 * :warning: structure
 * :warning: methods
+
 ### Parsers
 #### DCM
 * :warning: grayscale
@@ -73,4 +80,5 @@ ___
 
 ### Examples
 #### Linked  views
+
 #### Dicom upload
