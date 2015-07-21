@@ -31,15 +31,15 @@ Tag/version mechanism
 * :warning: compressed (j2k)
 * :warning: int8, unit8, int16, unit16
 
-### Loaders:
+### Loaders
 #### DCM
 * :warning: Creates series
 * :warning: Returns stack helper
 
-### Shaders:
+### Shaders
 #### Stack
 
-### Helpers:
+### Helpers
 #### Stack (should be "slice helper")
 * :warning: bouding box
 * :warning: slice
@@ -50,13 +50,15 @@ Tag/version mechanism
 ### Geometries
 #### Slice
 * :warning: oriented slice in a box
+
 #### Orthogonal
 * :warning: 3 orthogonal slices in a box
-### Widgets:
 
-### Examples:
+### Widgets
+
+### Examples
 #### Linked  views
-####
+#### Dicom upload
 
 # Guidelines:
 
