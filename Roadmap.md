@@ -17,9 +17,15 @@ ____
 #### VTK
 #### TRK
 
-Build system
+### Shaders
+#### Data shaders
+* Multiple (2) volumes (use RG for first volume and BA for second volume)
+* Volume rendering
 
-Tag/version mechanism
+### Tools
+#### Build system
+
+#### Tag/version mechanism
 ___
 
 ## :warning: Alpha
