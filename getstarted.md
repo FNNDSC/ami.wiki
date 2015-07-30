@@ -14,5 +14,3 @@ $> bower install
 ```
 $> gulp serve
 ```
-
-Note 1: it is too slow right now, it needs to be improved somehow watchify seems good.
