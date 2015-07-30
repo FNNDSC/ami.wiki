@@ -3,8 +3,8 @@
 ### Environment setup
 
 ```
-$> git clone
-$> cd
+$> git clone https://github.com/FNNDSC/vjs.git vjs
+$> cd !$
 $> npm install
 $> bower install
 ```
