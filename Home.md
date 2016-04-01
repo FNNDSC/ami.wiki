@@ -1,1 +1,1 @@
-Welcome to the vjs wiki!
+Welcome to the AMI wiki!
