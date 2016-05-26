@@ -9,6 +9,11 @@ src/ami.js
 gulpfile.js
 ```
 
+Update the build
+```
+$> gulp build
+```
+
 Commit changes.
 ```
 git commit -am "vx.x.x"
