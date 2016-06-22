@@ -19,7 +19,7 @@ Commit changes.
 git commit -am "vx.x.x"
 ```
 
-Got to #master branch.
+Go to #master branch.
 ```
 git checkout master
 ```
@@ -42,6 +42,9 @@ git push --tags
 ```
 
 Go back to #dev branch.
+```
+git checkout dev
+```
 
 Update package version. (**x**.**x**.**x**-dev)
 ```
