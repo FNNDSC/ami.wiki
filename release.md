@@ -35,10 +35,14 @@ git tag vx.x.x
 ```
 
 Push code
-
 ```
 git push origin master
 git push --tags
+```
+
+Publish to NPM
+```
+npm publish
 ```
 
 Go back to #dev branch.
