@@ -4,9 +4,8 @@ On #dev branch:
 
 Update package version (v**x**.**x**.**x**).
 ```
+bower.json
 package.json
-src/ami.js
-gulpfile.js
 ```
 
 Update the build
@@ -52,9 +51,8 @@ git checkout dev
 
 Update package version. (**x**.**x**.**x**-dev)
 ```
+bower.json
 package.json
-src/ami.js
-gulpfile.js
 ```
 
 Commit changes
