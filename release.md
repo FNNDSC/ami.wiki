@@ -10,6 +10,7 @@ package.json
 
 Update the build
 ```
+$> npm run demo
 $> npm run build:ami
 ```
 
