@@ -10,7 +10,7 @@ package.json
 
 Update the build
 ```
-$> gulp build
+$> npm run build:ami
 ```
 
 Commit changes.
