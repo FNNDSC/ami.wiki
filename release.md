@@ -2,7 +2,7 @@
 
 On #dev branch:
 
-Update package version (v**x**.**x**.**x**).
+Update package version (**x**.**x**.**x**).
 ```
 bower.json
 package.json
@@ -16,7 +16,7 @@ $> npm run build:ami
 
 Commit changes.
 ```
-git commit -am "vx.x.x"
+git commit -am "x.x.x"
 ```
 
 Go to #master branch.
@@ -31,7 +31,7 @@ git merge --no-ff dev
 
 Tag master.
 ```
-git tag vx.x.x
+git tag x.x.x
 ```
 
 Push code
@@ -58,7 +58,7 @@ package.json
 
 Commit changes
 ```
-git commit -am "vx.x.x-dev"
+git commit -am "x.x.x-dev"
 ```
 
 Push code
