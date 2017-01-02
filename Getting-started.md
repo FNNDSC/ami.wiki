@@ -23,7 +23,7 @@ renderer.setClearColor(0x2196F3, 1);
 container.appendChild(renderer0.domElement);
 
 ...
-// Render a scene
+// Render to screen
 renderer.render(scene, camera);
 ...
 ```
@@ -34,8 +34,57 @@ renderer.render(scene, camera);
 
 ### Scene
 Contains all elements to be rendered.
+
+Typical usage:
+```
+// create scene
+var scene = new THREE.Scene();
+
+...
+// add mesh to the scene
+scene.add( mesh );
+
+// add light to the scene
+scene.add( light );
+...
+```
+
 ### Camera
-### Interactor
+Defines the way we look at the scene.
+
+Typical usage:
+```
+
+// create the camera
+var  camera = new THREE.PerspectiveCamera(45, container.offsetWidth / container.offsetHeight, 0.01, 10000000);
+camera.position.x = 150;
+camera.position.y = 150;
+camera.position.z = 100;
+
+...
+scene.add( mesh );
+scene.add( light );
+...
+```
+
+### Controls
+Modifies the camera position/orientation in order to update the scene to be rendered.
+
+Typical usage:
+```
+
+// create the camera
+var  controls = new THREE.Trackball(camera, container);
+camera.position.x = 150;
+camera.position.y = 150;
+camera.position.z = 100;
+
+...
+scene.add( mesh );
+scene.add( light );
+...
+```
+
 ## AMI
 ### Parsers
 ### Loaders
