@@ -98,3 +98,6 @@ Base elements that contains all element specific required methods.
 
 ### Helpers
 Elements that connect loaders, parsers and models for common actions.
+
+## Next
+Look at the lessons to see how the pieces work together.
