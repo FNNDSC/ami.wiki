@@ -68,7 +68,7 @@ scene.add( light );
 ```
 
 ### Controls
-Modifies the camera position/orientation in order to update the scene to be rendered.
+Modifies the camera's position/orientation in order to update the scene to be rendered.
 
 Typical usage:
 ```
@@ -86,7 +86,15 @@ scene.add( light );
 ```
 
 ## AMI
-### Parsers
+
 ### Loaders
+Get an array buffers from urls.
+
+### Parsers
+Parse loader's output and convert it to a user friendly JS object.
+
 ### Models
+Base elements that contains all element specific required methods.
+
 ### Helpers
+Elements that connect loaders, parsers and models for common actions.
