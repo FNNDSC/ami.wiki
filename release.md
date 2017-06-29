@@ -4,7 +4,6 @@ On #dev branch:
 
 Update package version (**x**.**x**.**x**).
 ```
-bower.json
 package.json
 ```
 
@@ -52,7 +51,6 @@ git checkout dev
 
 Update package version. (**x**.**x**.**x**-dev)
 ```
-bower.json
 package.json
 ```
 
