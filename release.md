@@ -54,6 +54,12 @@ Update package version. (**x**.**x**.**x**-dev)
 package.json
 ```
 
+Update build version
+
+```
+$> yarn build:ami && yarn build:ami:prod
+```
+
 Commit changes
 ```
 git commit -am "x.x.x-dev"
