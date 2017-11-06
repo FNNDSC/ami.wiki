@@ -10,7 +10,7 @@ package.json
 Update the build
 ```
 $> yarn gen:index:lessons:cdn
-$> yarn build:ami:prod
+$> yarn build:ami && yarn build:ami:prod
 ```
 
 Commit changes.
